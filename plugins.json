@@ -107,6 +107,16 @@
       "requires_input": false,
       "pupdate": { "phase": "after" },
       "links": []
+    },
+    {
+      "id": "romm-sync",
+      "repo": "frozenwizard/pocket-sync-romm-plugin",
+      "name": "RomM Sync",
+      "author": "frozenwizard",
+      "description": "Syncs games, saves, memories and BIOS from the pocket to a RomM server",
+      "tags": ["romm", "memories", "saves", "sync"],
+      "requires_input": true,
+      "links": ["https://github.com/rommapp/romm"]
     }
   ]
 }

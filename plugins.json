@@ -129,6 +129,16 @@
       "requires_input": false,
       "pupdate": { "phase": "after" },
       "links": ["https://github.com/uniplexed/milliex68000"]
+    },
+    {
+      "id": "dethrace-rewired",
+      "repo": "alfatreze/dethrace-rewired-pocket-sync",
+      "name": "Dethrace Rewired",
+      "author": "alfatreze",
+      "description": "Turns your own copy of Carmageddon (1997, PC) into Dethrace Rewired and installs it, core included. Set the plugin's \"game\" folder first: the installed game, or just the setup file from GOG. Needs Pocket Sync 7.4.0 or later. Game not included; no network access.",
+      "tags": ["dethrace", "carmageddon", "game files"],
+      "requires_input": true,
+      "links": ["https://dethrace.tau-six2eight.com/"]
     }
   ]
 }

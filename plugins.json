@@ -117,6 +117,38 @@
       "tags": ["romm", "memories", "saves", "sync"],
       "requires_input": true,
       "links": ["https://github.com/rommapp/romm"]
+    },
+    {
+      "id": "neomillie-games",
+      "repo": "uniplexed/neomillie-games-plugin",
+      "name": "NeoMillie Games",
+      "author": "uniplexed",
+      "description": "For the NeoMillie Neo Geo cartridge core. Lists only the games whose files are on the SD card, can show every game again, and can compress the games to .mlz files, keeping or replacing the originals. No ROMs included; no network access.",
+      "tags": ["neogeo", "cartridge", "game-list"],
+      "requires_input": true,
+      "pupdate": { "phase": "after" },
+      "links": ["https://github.com/uniplexed/neomillie"]
+    },
+    {
+      "id": "milliex68000-games",
+      "repo": "uniplexed/milliex68000-games-plugin",
+      "name": "MillieX68000 Games",
+      "author": "uniplexed",
+      "description": "Builds the game list of the MillieX68000 Sharp X68000 core from the disk folders in Assets/x68000/common, boot disk first. Hides the entry of a game whose disks are gone. No disks or BIOS included; no network access.",
+      "tags": ["x68000", "computer", "game-list"],
+      "requires_input": false,
+      "pupdate": { "phase": "after" },
+      "links": ["https://github.com/uniplexed/milliex68000"]
+    },
+    {
+      "id": "dethrace-rewired",
+      "repo": "alfatreze/dethrace-rewired-pocket-sync",
+      "name": "Dethrace Rewired",
+      "author": "alfatreze",
+      "description": "Turns your own copy of Carmageddon (1997, PC) into Dethrace Rewired and installs it, core included. Set the plugin's \"game\" folder first: the installed game, or just the setup file from GOG. Needs Pocket Sync 7.4.0 or later. Game not included; no network access.",
+      "tags": ["dethrace", "carmageddon", "game files"],
+      "requires_input": true,
+      "links": ["https://dethrace.tau-six2eight.com/"]
     }
   ]
 }
